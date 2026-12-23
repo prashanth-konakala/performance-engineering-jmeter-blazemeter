@@ -1,0 +1,9 @@
+{
+  "name": "example-stress-test",
+  "plan": "jmeter/stress-test-plan.jmx",
+  "concurrency": 300,
+  "ramp_up_seconds": 600,
+  "regions": ["ap-south-1"],
+  "thresholds": {"error_rate_pct": 5.0},
+  "notes": "Example only. Get approval before stress testing shared environments."
+}

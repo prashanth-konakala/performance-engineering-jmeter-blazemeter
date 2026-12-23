@@ -1,0 +1,14 @@
+# Example BlazeMeter-style run configuration (shape only; adapt to your account).
+test:
+  name: example-load-test
+  plan: jmeter/load-test-plan.jmx
+  data_files:
+    - jmeter/data/users.example.csv
+  concurrency: 50
+  ramp_up_seconds: 300
+  hold_seconds: 1200
+  regions:
+    - ap-south-1
+  thresholds:
+    p95_ms: 800
+    error_rate_pct: 1.0
